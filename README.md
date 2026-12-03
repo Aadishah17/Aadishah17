@@ -24,15 +24,15 @@ I’m a Computer Science & Engineering student at Parul University. I build iPho
 
 <table>
   <tr>
-    <td width="38%" align="center">
-      <a href="https://github.com/Aadishah17/kompass">
-        <img src="https://raw.githubusercontent.com/Aadishah17/kompass/main/kompass-main/kompass.swiftpm/Assets.xcassets/AppIcon.appiconset/AppIcon.png" alt="Kompass app icon" width="200" height="200">
+    <td width="48%" align="center">
+      <a href="https://github.com/Aadishah17/cuda">
+        <img src="https://aadishah17.github.io/Aadi-Portfolio/assets/projects/cudadl.svg" alt="CUDADL project artwork" width="100%">
       </a>
     </td>
-    <td width="62%">
-      <h3>Kompass</h3>
-      <p>An offline-first iOS navigation prototype built with SwiftUI, MapKit, and Core Location. It uses bundled map tiles and local place search to help you find your bearings without Wi-Fi or mobile data.</p>
-      <p><a href="https://github.com/Aadishah17/kompass">Explore Kompass →</a></p>
+    <td width="52%">
+      <h3>CUDADL</h3>
+      <p>A deep-learning framework built from scratch in C++17 and CUDA. It includes a GPU tensor library, a custom memory pool, and Tensor Core matrix multiplication.</p>
+      <p><a href="https://github.com/Aadishah17/cuda">Explore CUDADL →</a></p>
     </td>
   </tr>
 </table>
@@ -44,7 +44,7 @@ I’m a Computer Science & Engineering student at Parul University. I build iPho
 | [**CollabLearn**](https://github.com/Aadishah17/CollabLearn) | Personalized study plans, peer mentorship, and real-time chat across web and Android. |
 | [**ALIVE**](https://github.com/Aadishah17/alive) | An iPhone app that turns study routines into quests with focus timers, attendance tracking, and Live Activities. |
 | [**CloudPrint**](https://github.com/Aadishah17/CloudPrint) | A distributed print queue with durable PostgreSQL job state and background worker recovery. |
-| [**CUDADL**](https://github.com/Aadishah17/cuda) | A C++17 and CUDA deep-learning framework with custom GPU memory management and Tensor Core matrix multiplication. |
+| [**Kompass**](https://github.com/Aadishah17/kompass) | Offline-first iOS navigation with bundled map tiles, local place search, and GPS tracking. |
 
 ## Tech stack
 
