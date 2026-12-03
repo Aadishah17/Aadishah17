@@ -10,6 +10,8 @@
     body { margin: 0; padding: clamp(20px, 5vw, 56px); }
     main { max-width: 920px; margin: auto; }
     a { color: #a4ccff; text-underline-offset: .2em; }
+    button { min-height: 44px; margin: 0 0 14px; padding: 6px 12px; border: 1px solid #526b92; border-radius: 8px; color: inherit; background: #142645; font: inherit; cursor: pointer; }
+    button:focus-visible { outline: 3px solid #ffca68; outline-offset: 3px; }
     img { display: block; width: 100%; height: auto; }
   </style>
 </head>
@@ -18,10 +20,28 @@
     <a href="https://github.com/Aadishah17#contribution-asteroids">← Aadi’s GitHub profile</a>
     <h1>Contribution Asteroids</h1>
     <p>Each asteroid marks a day of GitHub activity. The ship clears the calendar one week at a time.</p>
-    <picture>
+    <button id="animation-toggle" type="button" hidden>Pause animation</button>
+    <picture id="contribution-art">
       <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Aadishah17/Aadishah17/main/assets/contribution-asteroids.png">
       <img src="https://raw.githubusercontent.com/Aadishah17/Aadishah17/main/assets/contribution-asteroids.gif" alt="Spaceship flyby of Aadi’s GitHub contribution calendar" width="920" height="225">
     </picture>
   </main>
+  <script>
+    const toggle = document.querySelector("#animation-toggle");
+    const stillSource = document.querySelector("#contribution-art source");
+    const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
+    let playing = !reducedMotion.matches;
+
+    function setPlaying(next) {
+      playing = next;
+      stillSource.media = playing ? "not all" : "all";
+      toggle.textContent = playing ? "Pause animation" : "Play animation";
+    }
+
+    toggle.addEventListener("click", () => setPlaying(!playing));
+    reducedMotion.addEventListener("change", event => setPlaying(!event.matches));
+    setPlaying(playing);
+    toggle.hidden = false;
+  </script>
 </body>
 </html>
