@@ -50,15 +50,11 @@ I’m a Computer Science & Engineering student at Parul University. I build iPho
 
 ![SwiftUI](https://img.shields.io/badge/SwiftUI-123C75?style=flat-square&logo=swift) ![Kotlin](https://img.shields.io/badge/Kotlin-392867?style=flat-square&logo=kotlin) ![React](https://img.shields.io/badge/React-12495C?style=flat-square&logo=react) ![Node.js](https://img.shields.io/badge/Node.js-21523B?style=flat-square&logo=nodedotjs) ![.NET](https://img.shields.io/badge/.NET-452B69?style=flat-square&logo=dotnet) ![CUDA](https://img.shields.io/badge/CUDA-344917?style=flat-square&logo=nvidia)
 
-## Mini game · Signal Trail
+## Contribution Asteroids
 
-Collect amber signals, grow your trail, and see how long you can last. Play with arrow keys, WASD, or touch controls.
+My GitHub contribution calendar as an asteroid field. Each asteroid is a day I contributed, and its color shows how active that day was. Watch the ship clear the past year one week at a time.
 
-<a href="https://aadishah17.github.io/Aadishah17/">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/signal-trail.png">
-    <img src="assets/signal-trail.gif" alt="Play Signal Trail, a Snake-style game with a blue trail and amber pickups" width="100%">
-  </picture>
-</a>
-
-[Play Signal Trail →](https://aadishah17.github.io/Aadishah17/)
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/contribution-asteroids.png">
+  <img src="assets/contribution-asteroids.gif" alt="A spaceship clears asteroids from Aadi’s GitHub contribution calendar, with one column per week and one row per weekday." width="100%">
+</picture>
