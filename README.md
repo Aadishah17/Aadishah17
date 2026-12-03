@@ -1,17 +1,44 @@
-<img src="assets/profile-banner.jpg" alt="An amber route crosses a dark blue topographic map and becomes a circuit trace." width="100%">
+<p align="center">
+  <img src="assets/profile-hero.jpg" alt="Aadi Shah" width="100%">
+</p>
 
-# Hi, I’m Aadi Shah
+<p align="center"><strong>iOS · Full-stack · Systems</strong></p>
 
-**iOS, full-stack, and systems development**
+<p align="center">
+  <a href="https://aadishah17.github.io/Aadi-Portfolio/"><img src="https://img.shields.io/badge/Portfolio-123C75?style=for-the-badge&amp;logoColor=white" alt="View my portfolio"></a>
+  <a href="https://github.com/Aadishah17?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-24292F?style=for-the-badge&amp;logo=github" alt="Browse all repositories"></a>
+</p>
 
-I study Computer Science & Engineering at Parul University. I like building apps around practical constraints, from finding your way without a network connection to making sure a background job can recover after a restart.
+## About me
 
-[Portfolio](https://aadishah17.github.io/Aadi-Portfolio/) · [All repositories](https://github.com/Aadishah17?tab=repositories)
+I’m a Computer Science & Engineering student at Parul University. I build iPhone apps and full-stack tools, and I like digging into what makes them reliable when a connection drops or a worker restarts.
 
-## Selected projects
+## Featured project
 
-- **[Kompass](https://github.com/Aadishah17/kompass)** · An offline-first iOS navigation prototype with local place search and GPS tracking. Built with SwiftUI, MapKit, and Core Location.
-- **[ALIVE](https://github.com/Aadishah17/alive)** · An iPhone app that turns study routines into quests, with focus timers, attendance tracking, widgets, and Live Activities.
-- **[CollabLearn](https://github.com/Aadishah17/CollabLearn)** · A learning platform with personalized study plans, peer mentorship, and real-time messaging. Built with React, Node.js, and MongoDB.
-- **[CloudPrint](https://github.com/Aadishah17/CloudPrint)** · A distributed print queue with a .NET API, durable job state in PostgreSQL, and a background worker with recovery polling.
-- **[CUDADL](https://github.com/Aadishah17/cuda)** · A C++17 and CUDA deep-learning framework built from scratch, with custom GPU memory management and Tensor Core matrix multiplication.
+<table>
+  <tr>
+    <td width="52%">
+      <a href="https://github.com/Aadishah17/CollabLearn">
+        <img src="https://raw.githubusercontent.com/Aadishah17/CollabLearn/main/docs/screenshots/learner_dashboard.png" alt="CollabLearn learner dashboard" width="100%">
+      </a>
+    </td>
+    <td width="48%">
+      <h3>CollabLearn</h3>
+      <p>A learning platform with personalized study plans, peer mentorship, and real-time chat. It pairs a React web app with a native Android companion.</p>
+      <p><a href="https://github.com/Aadishah17/CollabLearn">Explore CollabLearn →</a></p>
+    </td>
+  </tr>
+</table>
+
+## More projects
+
+| Project | What it does |
+| --- | --- |
+| [**Kompass**](https://github.com/Aadishah17/kompass) | Offline-first iOS navigation with local place search and GPS tracking. |
+| [**ALIVE**](https://github.com/Aadishah17/alive) | An iPhone app that turns study routines into quests with focus timers, attendance tracking, and Live Activities. |
+| [**CloudPrint**](https://github.com/Aadishah17/CloudPrint) | A distributed print queue with durable PostgreSQL job state and background worker recovery. |
+| [**CUDADL**](https://github.com/Aadishah17/cuda) | A C++17 and CUDA deep-learning framework with custom GPU memory management and Tensor Core matrix multiplication. |
+
+## Tech stack
+
+![SwiftUI](https://img.shields.io/badge/SwiftUI-123C75?style=flat-square&logo=swift) ![Kotlin](https://img.shields.io/badge/Kotlin-392867?style=flat-square&logo=kotlin) ![React](https://img.shields.io/badge/React-12495C?style=flat-square&logo=react) ![Node.js](https://img.shields.io/badge/Node.js-21523B?style=flat-square&logo=nodedotjs) ![.NET](https://img.shields.io/badge/.NET-452B69?style=flat-square&logo=dotnet) ![CUDA](https://img.shields.io/badge/CUDA-344917?style=flat-square&logo=nvidia)
