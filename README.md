@@ -9,6 +9,13 @@
   <a href="https://github.com/Aadishah17?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-24292F?style=for-the-badge&amp;logo=github" alt="Browse all repositories"></a>
 </p>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/signal-wave.png">
+    <img src="assets/signal-wave.gif" alt="" width="100%">
+  </picture>
+</p>
+
 ## About me
 
 I’m a Computer Science & Engineering student at Parul University. I build iPhone apps and full-stack tools, and I like digging into what makes them reliable when a connection drops or a worker restarts.
@@ -42,3 +49,16 @@ I’m a Computer Science & Engineering student at Parul University. I build iPho
 ## Tech stack
 
 ![SwiftUI](https://img.shields.io/badge/SwiftUI-123C75?style=flat-square&logo=swift) ![Kotlin](https://img.shields.io/badge/Kotlin-392867?style=flat-square&logo=kotlin) ![React](https://img.shields.io/badge/React-12495C?style=flat-square&logo=react) ![Node.js](https://img.shields.io/badge/Node.js-21523B?style=flat-square&logo=nodedotjs) ![.NET](https://img.shields.io/badge/.NET-452B69?style=flat-square&logo=dotnet) ![CUDA](https://img.shields.io/badge/CUDA-344917?style=flat-square&logo=nvidia)
+
+## Mini game · Signal Trail
+
+Collect amber signals, grow your trail, and see how long you can last. Play with arrow keys, WASD, or touch controls.
+
+<a href="https://aadishah17.github.io/Aadishah17/">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/signal-trail.png">
+    <img src="assets/signal-trail.gif" alt="Play Signal Trail, a Snake-style game with a blue trail and amber pickups" width="100%">
+  </picture>
+</a>
+
+[Play Signal Trail →](https://aadishah17.github.io/Aadishah17/)
