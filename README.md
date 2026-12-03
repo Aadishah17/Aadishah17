@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/profile-hero.jpg" alt="Aadi Shah" width="100%">
+  <img src="assets/profile-hero-v2.jpg" alt="Aadi Shah" width="100%">
 </p>
 
 <p align="center"><strong>iOS · Full-stack · Systems</strong></p>
