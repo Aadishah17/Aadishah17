@@ -21,7 +21,7 @@ jobs:
       - name: Render public contribution calendar
         run: |
           python3 -m venv "$RUNNER_TEMP/asteroids-venv"
-          "$RUNNER_TEMP/asteroids-venv/bin/python" -m pip install --disable-pip-version-check Pillow==12.2.0
+          "$RUNNER_TEMP/asteroids-venv/bin/python" -m pip install --disable-pip-version-check Pillow==13.0.0
           "$RUNNER_TEMP/asteroids-venv/bin/python" scripts/render_asteroids.py
       - name: Publish updated artwork
         run: |
