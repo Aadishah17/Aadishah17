@@ -50,6 +50,10 @@ I’m a Computer Science & Engineering student at Parul University. I build iPho
 
 ![SwiftUI](https://img.shields.io/badge/SwiftUI-123C75?style=flat-square&logo=swift) ![Kotlin](https://img.shields.io/badge/Kotlin-392867?style=flat-square&logo=kotlin) ![React](https://img.shields.io/badge/React-12495C?style=flat-square&logo=react) ![Node.js](https://img.shields.io/badge/Node.js-21523B?style=flat-square&logo=nodedotjs) ![.NET](https://img.shields.io/badge/.NET-452B69?style=flat-square&logo=dotnet) ![CUDA](https://img.shields.io/badge/CUDA-344917?style=flat-square&logo=nvidia)
 
+![C++](https://img.shields.io/badge/C%2B%2B-16457A?style=flat-square&logo=cplusplus) ![Python](https://img.shields.io/badge/Python-25496B?style=flat-square&logo=python&logoColor=FFD65A) ![Java](https://img.shields.io/badge/Java-763B24?style=flat-square&logo=openjdk) ![JavaScript](https://img.shields.io/badge/JavaScript-5C4A16?style=flat-square&logo=javascript) ![TypeScript](https://img.shields.io/badge/TypeScript-164779?style=flat-square&logo=typescript&logoColor=8DCEFF) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-12495C?style=flat-square&logo=tailwindcss)
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-264D73?style=flat-square&logo=postgresql&logoColor=9CCBFF) ![MongoDB](https://img.shields.io/badge/MongoDB-21523B?style=flat-square&logo=mongodb&logoColor=73DA8B) ![Redis](https://img.shields.io/badge/Redis-792D30?style=flat-square&logo=redis) ![Docker](https://img.shields.io/badge/Docker-164779?style=flat-square&logo=docker&logoColor=82CCFF) ![Git](https://img.shields.io/badge/Git-803721?style=flat-square&logo=git&logoColor=FFAA8A) ![Xcode](https://img.shields.io/badge/Xcode-123C75?style=flat-square&logo=xcode&logoColor=8ED5FF)
+
 ## Contribution Asteroids
 
 My GitHub contribution calendar as an asteroid field. The ship scans one week at a time, and brighter asteroids mark busier days.
