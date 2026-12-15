@@ -52,9 +52,9 @@ I’m a Computer Science & Engineering student at Parul University. I build iPho
 
 ## Contribution Asteroids
 
-My GitHub contribution calendar as an asteroid field. Each asteroid is a day I contributed, and its color shows how active that day was. Watch the ship clear the past year one week at a time.
+My GitHub contribution calendar as an asteroid field. The ship scans one week at a time, and brighter asteroids mark busier days.
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/contribution-asteroids.png">
-  <img src="assets/contribution-asteroids.gif" alt="A spaceship clears asteroids from Aadi’s GitHub contribution calendar, with one column per week and one row per weekday." width="100%">
+  <img src="assets/contribution-asteroids.gif" alt="A ship scans Aadi’s GitHub contribution calendar. Columns are weeks, rows are weekdays, and brighter asteroids show more activity." width="100%">
 </picture>
