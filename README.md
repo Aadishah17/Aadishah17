@@ -48,11 +48,26 @@ I’m a Computer Science & Engineering student at Parul University. I build iPho
 
 ## Tech stack
 
-![SwiftUI](https://img.shields.io/badge/SwiftUI-123C75?style=flat-square&logo=swift) ![Kotlin](https://img.shields.io/badge/Kotlin-392867?style=flat-square&logo=kotlin) ![React](https://img.shields.io/badge/React-12495C?style=flat-square&logo=react) ![Node.js](https://img.shields.io/badge/Node.js-21523B?style=flat-square&logo=nodedotjs) ![.NET](https://img.shields.io/badge/.NET-452B69?style=flat-square&logo=dotnet) ![CUDA](https://img.shields.io/badge/CUDA-344917?style=flat-square&logo=nvidia)
+<a href="https://aadishah17.github.io/Aadishah17/stack/">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="docs/stack/still.webp">
+    <img src="docs/stack/orbit.webp" alt="Explore 18 technologies in 3D, from SwiftUI to CUDA, orbiting a blue planet." width="100%">
+  </picture>
+</a>
 
-![C++](https://img.shields.io/badge/C%2B%2B-16457A?style=flat-square&logo=cplusplus) ![Python](https://img.shields.io/badge/Python-25496B?style=flat-square&logo=python&logoColor=FFD65A) ![Java](https://img.shields.io/badge/Java-763B24?style=flat-square&logo=openjdk) ![JavaScript](https://img.shields.io/badge/JavaScript-5C4A16?style=flat-square&logo=javascript) ![TypeScript](https://img.shields.io/badge/TypeScript-164779?style=flat-square&logo=typescript&logoColor=8DCEFF) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-12495C?style=flat-square&logo=tailwindcss)
+[Spin the orbit in 3D](https://aadishah17.github.io/Aadishah17/stack/) or pick a badge to see how I use it.
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-264D73?style=flat-square&logo=postgresql&logoColor=9CCBFF) ![MongoDB](https://img.shields.io/badge/MongoDB-21523B?style=flat-square&logo=mongodb&logoColor=73DA8B) ![Redis](https://img.shields.io/badge/Redis-792D30?style=flat-square&logo=redis) ![Docker](https://img.shields.io/badge/Docker-164779?style=flat-square&logo=docker&logoColor=82CCFF) ![Git](https://img.shields.io/badge/Git-803721?style=flat-square&logo=git&logoColor=FFAA8A) ![Xcode](https://img.shields.io/badge/Xcode-123C75?style=flat-square&logo=xcode&logoColor=8ED5FF)
+**Mobile**<br>
+[![SwiftUI](https://img.shields.io/badge/SwiftUI-123C75?style=flat-square&logo=swift)](https://aadishah17.github.io/Aadishah17/stack/#swiftui) [![Xcode](https://img.shields.io/badge/Xcode-123C75?style=flat-square&logo=xcode&logoColor=8ED5FF)](https://aadishah17.github.io/Aadishah17/stack/#xcode) [![Kotlin](https://img.shields.io/badge/Kotlin-392867?style=flat-square&logo=kotlin)](https://aadishah17.github.io/Aadishah17/stack/#kotlin) [![Java](https://img.shields.io/badge/Java-763B24?style=flat-square&logo=openjdk)](https://aadishah17.github.io/Aadishah17/stack/#java)
+
+**Web**<br>
+[![JavaScript](https://img.shields.io/badge/JavaScript-5C4A16?style=flat-square&logo=javascript)](https://aadishah17.github.io/Aadishah17/stack/#javascript) [![TypeScript](https://img.shields.io/badge/TypeScript-164779?style=flat-square&logo=typescript&logoColor=8DCEFF)](https://aadishah17.github.io/Aadishah17/stack/#typescript) [![React](https://img.shields.io/badge/React-12495C?style=flat-square&logo=react)](https://aadishah17.github.io/Aadishah17/stack/#react) [![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-12495C?style=flat-square&logo=tailwindcss)](https://aadishah17.github.io/Aadishah17/stack/#tailwindcss)
+
+**Backend & data**<br>
+[![Node.js](https://img.shields.io/badge/Node.js-21523B?style=flat-square&logo=nodedotjs)](https://aadishah17.github.io/Aadishah17/stack/#nodejs) [![.NET](https://img.shields.io/badge/.NET-452B69?style=flat-square&logo=dotnet)](https://aadishah17.github.io/Aadishah17/stack/#dotnet) [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-264D73?style=flat-square&logo=postgresql&logoColor=9CCBFF)](https://aadishah17.github.io/Aadishah17/stack/#postgresql) [![MongoDB](https://img.shields.io/badge/MongoDB-21523B?style=flat-square&logo=mongodb&logoColor=73DA8B)](https://aadishah17.github.io/Aadishah17/stack/#mongodb) [![Redis](https://img.shields.io/badge/Redis-792D30?style=flat-square&logo=redis)](https://aadishah17.github.io/Aadishah17/stack/#redis)
+
+**Systems & tools**<br>
+[![C++](https://img.shields.io/badge/C%2B%2B-16457A?style=flat-square&logo=cplusplus)](https://aadishah17.github.io/Aadishah17/stack/#cplusplus) [![CUDA](https://img.shields.io/badge/CUDA-344917?style=flat-square&logo=nvidia)](https://aadishah17.github.io/Aadishah17/stack/#cuda) [![Python](https://img.shields.io/badge/Python-25496B?style=flat-square&logo=python&logoColor=FFD65A)](https://aadishah17.github.io/Aadishah17/stack/#python) [![Docker](https://img.shields.io/badge/Docker-164779?style=flat-square&logo=docker&logoColor=82CCFF)](https://aadishah17.github.io/Aadishah17/stack/#docker) [![Git](https://img.shields.io/badge/Git-803721?style=flat-square&logo=git&logoColor=FFAA8A)](https://aadishah17.github.io/Aadishah17/stack/#git)
 
 ## Contribution Asteroids
 
