@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#030819">
+  <title>Tech stack in 3D · Aadi Shah</title>
+  <meta name="description" content="Spin Aadi Shah’s 3D tech stack and open the code behind his iOS, web and GPU projects.">
+  <link rel="preload" href="fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="stack.css">
+  <link rel="icon" href="orbit.svg" type="image/svg+xml">
+  <script type="module" src="stack.js"></script>
+</head>
+<body>
+  <header>
+    <a class="name" href="https://github.com/Aadishah17">
+      <img src="orbit.svg" width="40" height="40" alt="">Aadi Shah
+    </a>
+    <h1>Tech stack</h1>
+    <nav aria-label="Aadi’s work">
+      <a href="https://aadishah17.github.io/Aadi-Portfolio/">Portfolio <svg><use href="#open"/></svg></a>
+      <a href="https://github.com/Aadishah17" class="profile">GitHub <svg><use href="#open"/></svg></a>
+    </nav>
+  </header>
+  <main>
+    <canvas id="sky" aria-hidden="true"></canvas>
+    <section id="scene" aria-label="Orbiting technologies" aria-describedby="hint">
+      <canvas id="paths" aria-hidden="true"></canvas>
+      <canvas id="planet" aria-hidden="true"></canvas>
+      <div id="tools" role="group" aria-label="Select a technology"></div>
+      <div id="tooltip" aria-hidden="true" hidden></div>
+      <noscript>
+        <img src="still.webp" alt="Eighteen technology logos orbit a ringed blue planet.">
+        <p>Enable JavaScript to rotate the planet or <a href="https://github.com/Aadishah17#tech-stack">view the badges on GitHub</a>.</p>
+      </noscript>
+    </section>
+    <div class="controls">
+      <p id="hint">
+        <svg viewBox="0 0 24 24"><path d="M5 10a9 4 0 1 1 1 5m-4-1 4 1-1 4M9 12h6m-3-3v6"/></svg>
+        Drag to rotate. Select a logo to see the code.
+      </p>
+      <button id="motion" type="button" aria-label="Pause rotation">
+        <svg viewBox="0 0 24 24"><path id="pause" d="M8 6v12m8-12v12"/><path id="play" d="M7 4.5 19 12 7 19.5Z"/></svg>
+      </button>
+    </div>
+    <section id="inspector" aria-label="Selected technology">
+      <div id="detail" aria-live="polite" aria-atomic="true">
+        <div class="identity">
+          <img id="logo" width="44" height="44" alt="">
+          <div><p id="group"></p><h2 id="name"></h2></div>
+        </div>
+        <div class="example">
+          <p id="description"></p>
+          <a id="source"><span></span><svg><use href="#open"/></svg></a>
+        </div>
+      </div>
+      <div class="stepper">
+        <button type="button" id="previous" aria-label="Previous technology" aria-keyshortcuts="ArrowLeft"><svg viewBox="0 0 24 24"><path d="m14.5 6-6 6 6 6"/></svg></button>
+        <span id="position" aria-hidden="true"></span>
+        <button type="button" id="next" aria-label="Next technology" aria-keyshortcuts="ArrowRight"><svg viewBox="0 0 24 24"><path d="m9.5 6 6 6-6 6"/></svg></button>
+      </div>
+    </section>
+  </main>
+  <svg width="0" height="0" aria-hidden="true" style="position:absolute">
+    <symbol id="open" viewBox="0 0 20 20"><path d="M5 15 15 5M5 5h10v10"/></symbol>
+  </svg>
+</body>
+</html>
